@@ -20,7 +20,7 @@ Providing resources for education, certification, training and the broader aspec
 
 Providing resources to find career and job opportunities, tips, training, resources and more
 
-# ****E. Thriving at Work → Career Advancement****
+**# E. Thriving at Work → Career Advancement**
 
 Access to personal and professional growth, moving beyond merely surviving in the workplace to flourishing and progressing.
 
