@@ -4,15 +4,15 @@ CCN CyberPath GTA" is a project aimed at defining a roadmap for cybersecurity in
 
 _The main CyberPath phases are:_
 
-**# A. Settlement → Arrival & Integration**
+** A. Settlement → Arrival & Integration**
 
 The process of newcomers arriving and starting to integrate into their new environment.
 
-**# B. Networking → Building Connections**
+** B. Networking → Building Connections**
 
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
 
-**# C. Education → Skill Development**
+** C. Education → Skill Development**
 
 Providing resources for education, certification, training and the broader aspects of acquiring new skills and knowledge.
 
@@ -20,7 +20,7 @@ Providing resources for education, certification, training and the broader aspec
 
 Providing resources to find career and job opportunities, tips, training, resources and more
 
-**# E. Thriving at Work → Career Advancement**
+** E. Thriving at Work → Career Advancement**
 
 Access to personal and professional growth, moving beyond merely surviving in the workplace to flourishing and progressing.
 
