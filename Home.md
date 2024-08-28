@@ -16,11 +16,11 @@ Finding your tribe, your network to build out a personal and business network fo
 
 Providing resources for education, certification, training and the broader aspects of acquiring new skills and knowledge.
 
-****4. Finding Work → Career Opportunities****
+****D. Finding Work → Career Opportunities****
 
 Providing resources to find career and job opportunities, tips, training, resources and more
 
-# ****5. Thriving at Work → Career Advancement****
+# ****E. Thriving at Work → Career Advancement****
 
 Access to personal and professional growth, moving beyond merely surviving in the workplace to flourishing and progressing.
 
