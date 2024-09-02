@@ -12,16 +12,27 @@ The process of newcomers arriving and starting to integrate into their new envir
 
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
 
-**C. Education → Skill Development**
 
-Providing resources for education, certification, training and the broader aspects of acquiring new skills and knowledge.
+https://owasp.org/www-chapter-toronto/[OWASP Toronto]
+A local chapter of the Open Web Application Security Project, offering regular meetups and workshops focused on application security.
 
-**D. Finding Work → Career Opportunities**
+https://engage.isaca.org/torontochapter/home[ISACA Toronto]
+Provides resources, networking opportunities, and certifications for IT governance, risk management, and cybersecurity professionals.
 
-Providing resources to find career and job opportunities, tips, training, resources and more
+https://www.bsidesto.ca/[Bsides Toronto]
+An annual community-driven event that promotes free information security education and collaboration.
 
-**E. Thriving at Work → Career Advancement**
+https://isc2chapter-toronto.ca/[ISC2 Toronto]
+A local chapter offering educational events, networking opportunities, and support for certifications like CISSP.
 
-Access to personal and professional growth, moving beyond merely surviving in the workplace to flourishing and progressing.
+https://www.meetup.com/Cyber-Ladies-Toronto/[Leading Cyber Ladies Toronto]
+A community for women in cybersecurity, offering mentorship, networking, and professional development opportunities.
 
+https://www.wicys.org/wicys-ontario-canada-affiliate/[Women in CyberSecurity (WiCyS) Toronto Affiliate]
+Focuses on recruiting, retaining, and advancing women in cybersecurity. It offers networking events, professional development, and mentoring programs.
 
+https://defcontoronto.com/[https://defcontoronto.com/]
+A local chapter of the global DefCon group. It hosts monthly meetups for cybersecurity enthusiasts, hackers, and information security professionals.
+
+https://hacklab.to/[HackerLab.to]
+A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
