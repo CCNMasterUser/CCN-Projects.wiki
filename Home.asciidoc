@@ -4,7 +4,9 @@ CCN CyberPath GTA" is a project aimed at defining a roadmap for cybersecurity in
 
 _The main CyberPath phases are:_
 
-**A. Settlement → Arrival & Integration** - The process of newcomers arriving and starting to integrate into their new environment.
+**A. Settlement → Arrival & Integration**
+
+The process of newcomers arriving and starting to integrate into their new environment.
 
 https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Government of Canada information pages for newcomers
 
@@ -28,8 +30,9 @@ https://www.creditcanada.com/[Credit Canada Debt Solutions]
 
 https://wwww.westnh.org/[West Neighbourhood House Financial Empowerment Program]
   
+  
 
-**B. Networking → Building Connections**  
+**B. Networking → Building Connections**
   
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
 
