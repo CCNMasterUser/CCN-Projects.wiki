@@ -1,6 +1,6 @@
 **CCN GTA CYBERPATHS**
 
-CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity in the Greater Toronto Area (GTA). It provides individuals at different stages of their career or arrival in Toronto, including new immigrants, with access to various city and community services across the GTA. The program is designed to help participants grow their cybersecurity careers through city services (immigration, business services), networking, education, certification, mentoring, and more. The initiative is planned to be expanded to other cities under names like "CCN CyberPath Calgary" and "CCN CyberPath Edmonton."
+CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity resources in the Greater Toronto Area (GTA). It provides individuals at different stages of their career or arrival in Toronto, including new immigrants, with access to various city and community services across the GTA. The program is designed to help participants grow their cybersecurity careers through city services (immigration, business services), networking, education, certification, mentoring, and more. The initiative is planned to be expanded to other cities under names like "CCN CyberPath Calgary" and "CCN CyberPath Edmonton."
 
 _Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information._
 
@@ -60,6 +60,14 @@ A local chapter of the global DefCon group. It hosts monthly meetups for cyberse
 
 https://hacklab.to/[HackerLab.to]
 A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
+
+siberX – add blob for org
+https://www.siberx.org/
+
+https://cybersecurecatalyst.ca/[Rogers CyberSecure Catalyst] – A major global hub for cybersecurity training, entrepreneurship, research, policy development and public education. https://www.torontomu.ca/brampton/cybersecure/[Toronto Metropolitan University’s] national centre for training, innovation and collaboration in cybersecurity, headquartered in Brampton, Ontario
+
+https://www.task.to/[Toronto Area Security Klatch (TASK)] – TASK provides a forum for experts to encourage discussion and share expertise in understanding the latest trends and security threats facing computer networks, systems and data.
+
 
 **C. Training → Keeping up to date & Explore new topics**
 
