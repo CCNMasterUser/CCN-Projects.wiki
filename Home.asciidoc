@@ -18,7 +18,7 @@ _Please note that the list of links and resources provided is not exhaustive. It
 
 * https://www.canada.ca/en/employment-social-development/services/sin/qualify.html/[Social Insurance Number]
 
-** Housing Services **
+** Housing Services
 
 * https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
 
@@ -30,8 +30,7 @@ _Please note that the list of links and resources provided is not exhaustive. It
 
 * https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
 
-** Employment Services
-JobStart, COSTI Immigrant Services, ACCES Employment.
+** Employment Services - JobStart, COSTI Immigrant Services, ACCES Employment.
 Employment Ontario (Government of Ontario): ontario.ca/employmentontario
 Job Centre (City of Toronto): toronto.ca/services-payments/jobs-opportunities/job-programs/
 Toronto Region Immigrant Employment Council (TRIEC): triec.ca
