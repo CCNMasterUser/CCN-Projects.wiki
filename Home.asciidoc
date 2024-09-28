@@ -110,7 +110,7 @@ Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital,
 
 * https://wwww.health.gov.on.ca/[Ontario Ministry of Health and Long-Term Care]
 
-* https:/www.toronto.ca/community-people/health-wellness-care/mental-health/[Toronto Mental Health Services]
+* https://www.toronto.ca/community-people/health-wellness-care/mental-health/[Toronto Mental Health Services]
 
 * https://www.toronto.ca/services-payments/health/[Toronto Public Health]
 
@@ -122,7 +122,7 @@ Women Services
 
 * https://www.ywctoronto.org/[YWCA Toronto]
 
-* https://www: wcyr.ca/[Women’s Centre of York Region]
+* https://www.wcyr.ca/[Women’s Centre of York Region]
 
 * https://www.womanact.ca/[WomanACT (Women Abuse Council of Toronto)]
 
