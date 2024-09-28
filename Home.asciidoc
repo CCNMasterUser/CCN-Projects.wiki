@@ -6,7 +6,7 @@ _Please note that the list of links and resources provided is not exhaustive. It
 
 **NEWCOMERS - Information specific to Canadian newcomers.**
 
-. Settlement Services:
+** Settlement Services**
 
 * https://www.costi.org/[COSTI Immigrant Services] 
 
@@ -64,18 +64,18 @@ LINC (Language Instruction for Newcomers to Canada): canada.ca/en/immigration-re
 Childcare:
 Ontario Ministry of Children and Youth Services: ontario.ca/page/ministry-children-community-and-social-services
 Toronto Children's Services: toronto.ca/community-people/children-services/
-Transportation:
+
+**Transportation Services**
 Toronto Transit Commission (TTC): https://ttc.ca 
 Ontario Ministry of Transportation: https://mto.gov.on.ca 
 Go Transit system: https://www.gotransit.com/en 
+----
 
-
-
+----
 _The main CyberPath phases are:_
 ----
 
 ----
-
 **A. Settlement → Arrival & Integration**
 
 The process of newcomers arriving and starting to integrate into their new environment.
