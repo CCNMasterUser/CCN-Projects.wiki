@@ -7,8 +7,10 @@ _The main CyberPath phases are:_
 **A. Settlement → Arrival & Integration**
 
 The process of newcomers arriving and starting to integrate into their new environment.
+
 https://ircc.canada.ca/english/newcomers/services/index.asp/[Newcomer Services]
 Government of Canada information pages for newcomers
+
 https://cba.ca/newcomers-to-canada/[Banking for Newcomers]
 Canadian Banking Association for banking options and guidance
 
