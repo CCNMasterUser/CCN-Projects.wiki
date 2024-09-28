@@ -7,25 +7,31 @@ _Please note that the list of links and resources provided is not exhaustive. It
 **NEWCOMERS - Information specific to Canadian newcomers.**
 
 . Settlement Services:
-https://www.costi.org/[COSTI Immigrant Services] 
 
-https://www.settlement.org/[Settlement.Org]
+* https://www.costi.org/[COSTI Immigrant Services] 
 
-https://www.cicscanada.com/[Centre for Immigrant and Community Services (CICS)]
+* https://www.settlement.org/[Settlement.Org]
 
-https://www.tno-toronto.org/[The Neighbourhood Organization (TNO)]
+* https://www.cicscanada.com/[Centre for Immigrant and Community Services (CICS)]
 
-. https://www.canada.ca/en/employment-social-development/services/sin/qualify.html/[Social Insurance Number]
+* https://www.tno-toronto.org/[The Neighbourhood Organization (TNO)]
 
-. Housing Services
+* https://www.canada.ca/en/employment-social-development/services/sin/qualify.html/[Social Insurance Number]
 
-https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
+** Housing Services **
 
-Housing Connections (City of Toronto): toronto.ca/housing
-Ontario Non-Profit Housing Association (ONPHA): onpha.on.ca
-Habitat for Humanity GTA: habitatgta.ca
-Salvation Army Housing Services: salvationarmy.ca/housing 
-Employment: JobStart, COSTI Immigrant Services, ACCES Employment.
+* https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
+
+* https://wwww.toronto.ca/housing/[Housing Connections (City of Toronto)}
+
+* https://www.onpha.on.ca/[Ontario Non-Profit Housing Association (ONPHA)]
+
+* https://www.habitatgta.ca/[Habitat for Humanity GTA]
+
+* https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
+
+** Employment Services **
+JobStart, COSTI Immigrant Services, ACCES Employment.
 Employment Ontario (Government of Ontario): ontario.ca/employmentontario
 Job Centre (City of Toronto): toronto.ca/services-payments/jobs-opportunities/job-programs/
 Toronto Region Immigrant Employment Council (TRIEC): triec.ca
