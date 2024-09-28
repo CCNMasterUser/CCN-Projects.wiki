@@ -32,15 +32,15 @@ Housing Services
 
 Employment Services - JobStart, COSTI Immigrant Services, ACCES Employment, etc.
 
-Employment Ontario (Government of Ontario): ontario.ca/employmentontario
-Job Centre (City of Toronto): toronto.ca/services-payments/jobs-opportunities/job-programs/
-Toronto Region Immigrant Employment Council (TRIEC): triec.ca
-Ontario Immigrant Nominee Program (OINP): ontario.ca/page/ontario-immigrant-nominee-program
-Skills for Change: skillsforchange.org
-Healthcare: Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services.
-Ontario Health Insurance Plan (OHIP): ontario.ca/page/apply-ohip-and-get-health-card 
-Toronto Public Health: toronto.ca/services-payments/health/ 
-Health Access Centre (HAC): health.gov.on.ca  
+* https://www.ontario.ca/employmentontario/[Employment Ontario (Government of Ontario)]
+
+* https://www.toronto.ca/services-payments/jobs-opportunities/job-programs/[Job Centre (City of Toronto)]
+
+* https://www.triec.ca/[Toronto Region Immigrant Employment Council (TRIEC)]
+
+* https://www.ontario.ca/page/ontario-immigrant-nominee-program/[Ontario Immigrant Nominee Program (OINP)]
+
+* https://www.skillsforchange.org/[Skills for Change]
 
 Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.
 
@@ -103,6 +103,31 @@ Transportation Services
 * https://www.mto.gov.on.ca/[Ontario Ministry of Transportation]
 
 * https://www.gotransit.com/en/[Go Transit system]
+
+Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services, etc.
+
+* https://www.ontario.ca/page/apply-ohip-and-get-health-card/[Ontario Health Insurance Plan (OHIP)]
+
+* https://wwww.health.gov.on.ca/[Ontario Ministry of Health and Long-Term Care]
+
+* https:/www.toronto.ca/community-people/health-wellness-care/mental-health/[Toronto Mental Health Services]
+
+* https://www.toronto.ca/services-payments/health/[Toronto Public Health]
+
+* https://www.health.gov.on.ca/[Health Access Centre (HAC)]
+
+Women Services
+
+* https://www.newcomerwomen.org/[Newcomer Women’s Services Toronto (NEW)]
+
+* https://www.ywctoronto.org/[YWCA Toronto]
+
+* https://www: wcyr.ca/[Women’s Centre of York Region]
+
+* https://www.womanact.ca/[WomanACT (Women Abuse Council of Toronto)]
+
+* https://wwwschliferclinic.com/[Barbra Schlifer Commemorative Clinic (Legal and Counseling Services for Women)]
+
 ----
 
 ----
@@ -183,7 +208,7 @@ Finding the right tools, to build out and update your personal skills and experi
 
 * https://learn.microsoft.com/en-us/azure/[Azure Documentation] – Learn about and find how to build and manage powerful applications using Microsoft Azure cloud services. Get documentation, example code, tutorials, and more.
 
-* https://www.getcybersafe.gc.ca/[October is Cybersecurity Awareness Month] – Canadian events and resources
+* https://www.getcybersafe.gc.ca/[Cybersecurity Awareness Month - October] – Canadian events and resources
 
 * https://staysafeonline.org/programs/identity-management-day/[Identity Management Day] – The mission of Identity Management Day is to educate business leaders and IT decision makers on the importance of identity management and key components including governance, identity-centric security best practices, processes, and technology, with a special focus on the dangers of not properly securing identities and access credentials.
 
