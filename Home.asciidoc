@@ -36,3 +36,7 @@ A local chapter of the global DefCon group. It hosts monthly meetups for cyberse
 
 https://hacklab.to/[HackerLab.to]
 A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
+
+**C. Training → Keeping up to date & Explore new topics**
+
+Finding the right tools, to build out and update your personal skills and experience
