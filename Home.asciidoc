@@ -4,7 +4,71 @@ CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity res
 
 _Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information._
 
+**NEWCOMERS - Information specific to Canadian newcomers.**
+
+. Settlement Services:
+https://www.costi.org/[COSTI Immigrant Services] 
+
+https://www.settlement.org/[Settlement.Org]
+
+https://www.cicscanada.com/[Centre for Immigrant and Community Services (CICS)]
+
+https://www.tno-toronto.org/[The Neighbourhood Organization (TNO)]
+
+. https://www.canada.ca/en/employment-social-development/services/sin/qualify.html/[Social Insurance Number]
+
+. Housing Services
+
+https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
+
+Housing Connections (City of Toronto): toronto.ca/housing
+Ontario Non-Profit Housing Association (ONPHA): onpha.on.ca
+Habitat for Humanity GTA: habitatgta.ca
+Salvation Army Housing Services: salvationarmy.ca/housing 
+Employment: JobStart, COSTI Immigrant Services, ACCES Employment.
+Employment Ontario (Government of Ontario): ontario.ca/employmentontario
+Job Centre (City of Toronto): toronto.ca/services-payments/jobs-opportunities/job-programs/
+Toronto Region Immigrant Employment Council (TRIEC): triec.ca
+Ontario Immigrant Nominee Program (OINP): ontario.ca/page/ontario-immigrant-nominee-program
+Skills for Change: skillsforchange.org
+Healthcare: Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services.
+Ontario Health Insurance Plan (OHIP): ontario.ca/page/apply-ohip-and-get-health-card 
+Toronto Public Health: toronto.ca/services-payments/health/ 
+Health Access Centre (HAC): health.gov.on.ca  
+Education: Toronto District School Board (TDSB) ESL Programs, Seneca College Bridging Programs.
+Toronto District School Board (TDSB): tdsb.on.ca 
+Toronto Catholic District School Board (TCDSB): tcdsb.org
+Ontario Ministry of Education: ontario.ca/page/ministry-education
+Seneca College: senecacollege.ca
+George Brown College: georgebrown.ca
+Cultural and Community Centers:
+Centre for Immigrant and Community Services (CICS): cicscanada.com 
+Legal Assistance: Legal Aid Ontario, FCJ Refugee Centre.
+Legal Aid Ontario: legalaid.on.ca
+Immigration Legal Services (City of Toronto): toronto.ca/community-people/immigrants-settling 
+Refugee Law Office (RLO): legalaid.on.ca/legal-services/refugee-law-office/ 
+Ontario Justice Education Network (OJEN): ojen.ca  
+Community Legal Clinics Ontario: legalaid.on.ca/legal-services/legal-clinics/ 
+Social Integration: YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office.
+Language Training Institute (LTI): languagetraining.ca
+Toronto Language Training Centre: No direct link available; check for local language training resources through government and community services.
+Ontario Language Training (OLT): settlement.org/ontario/education/ 
+English Language Training (ELT): eltontario.com
+LINC (Language Instruction for Newcomers to Canada): canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/new-life-canada/improve-english-french.html 
+Childcare:
+Ontario Ministry of Children and Youth Services: ontario.ca/page/ministry-children-community-and-social-services
+Toronto Children's Services: toronto.ca/community-people/children-services/
+Transportation:
+Toronto Transit Commission (TTC): https://ttc.ca 
+Ontario Ministry of Transportation: https://mto.gov.on.ca 
+Go Transit system: https://www.gotransit.com/en 
+
+
+
 _The main CyberPath phases are:_
+----
+
+----
 
 **A. Settlement → Arrival & Integration**
 
@@ -80,8 +144,14 @@ Finding the right tools, to build out and update your personal skills and experi
 
 * https://staysafeonline.org/programs/identity-management-day/[Identity Management Day] – The mission of Identity Management Day is to educate business leaders and IT decision makers on the importance of identity management and key components including governance, identity-centric security best practices, processes, and technology, with a special focus on the dangers of not properly securing identities and access credentials.
 
-* httpd://wwww.sans.org/[SANS Institute] - Resources and training
+* https://wwww.sans.org/[SANS Institute] - Resources and training
 
 * https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] – Canada specific cybersecurity resources
 
 * https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] – USA-based resources for cybersecurity professionals
+
+----
+
+----
+
+**D.   **
