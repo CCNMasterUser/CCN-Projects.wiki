@@ -188,7 +188,7 @@ Finding your tribe, your network to build out a personal and business network fo
 
 * https://hacklab.to/[HackerLab.to] - A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
 
-https://www.siberx.org/[siberX] – Organization that delivers innovative solutions to cybersecurity training, awareness, and programming.
+* https://www.siberx.org/[siberX] – Organization that delivers innovative solutions to cybersecurity training, awareness, and programming.
 
 * https://cybersecurecatalyst.ca/[Rogers CyberSecure Catalyst] – A major global hub for cybersecurity training, entrepreneurship, research, policy development and public education. https://www.torontomu.ca/brampton/cybersecure/[Toronto Metropolitan University’s] national centre for training, innovation and collaboration in cybersecurity, headquartered in Brampton, Ontario
 
@@ -222,4 +222,4 @@ Finding the right tools, to build out and update your personal skills and experi
 
 ----
 
-**D.   **
+**D.  MORE DATA here **
