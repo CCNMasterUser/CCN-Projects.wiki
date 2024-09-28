@@ -37,32 +37,23 @@ https://wwww.westnh.org/[West Neighbourhood House Financial Empowerment Program]
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
 
 
-https://owasp.org/www-chapter-toronto/[OWASP Toronto]
-A local chapter of the Open Web Application Security Project, offering regular meetups and workshops focused on application security.
+https://owasp.org/www-chapter-toronto/[OWASP Toronto] - A local chapter of the Open Web Application Security Project, offering regular meetups and workshops focused on application security.
 
-https://engage.isaca.org/torontochapter/home[ISACA Toronto]
-Provides resources, networking opportunities, and certifications for IT governance, risk management, and cybersecurity professionals.
+https://engage.isaca.org/torontochapter/home[ISACA Toronto] - ISACA rovides resources, networking opportunities, and certifications for IT governance, risk management, and cybersecurity professionals.
 
-https://www.bsidesto.ca/[Bsides Toronto]
-An annual community-driven event that promotes free information security education and collaboration.
+https://www.bsidesto.ca/[Bsides Toronto] - An annual community-driven event that promotes free information security education and collaboration.
 
-https://isc2chapter-toronto.ca/[ISC2 Toronto]
-A local chapter offering educational events, networking opportunities, and support for certifications like CISSP.
+https://isc2chapter-toronto.ca/[ISC2 Toronto] - The ISC2 local chapter offering educational events, networking opportunities, and support for certifications like CISSP.
 
-https://www.meetup.com/Cyber-Ladies-Toronto/[Leading Cyber Ladies Toronto]
-A community for women in cybersecurity, offering mentorship, networking, and professional development opportunities.
+https://www.meetup.com/Cyber-Ladies-Toronto/[Leading Cyber Ladies Toronto] - A community for women in cybersecurity, offering mentorship, networking, and professional development opportunities.
 
-https://www.wicys.org/wicys-ontario-canada-affiliate/[Women in CyberSecurity (WiCyS) Toronto Affiliate]
-Focuses on recruiting, retaining, and advancing women in cybersecurity. It offers networking events, professional development, and mentoring programs.
+https://www.wicys.org/wicys-ontario-canada-affiliate/[Women in CyberSecurity (WiCyS) Toronto Affiliate] - Organization focused on recruiting, retaining, and advancing women in cybersecurity. It offers networking events, professional development, and mentoring programs.
 
-https://defcontoronto.com/[https://defcontoronto.com/]
-A local chapter of the global DefCon group. It hosts monthly meetups for cybersecurity enthusiasts, hackers, and information security professionals.
+https://defcontoronto.com/[https://defcontoronto.com/] - A local chapter of the global DefCon group. It hosts monthly meetups for cybersecurity enthusiasts, hackers, and information security professionals.
 
-https://hacklab.to/[HackerLab.to]
-A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
+https://hacklab.to/[HackerLab.to] - A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
 
-siberX – add blob for org
-https://www.siberx.org/
+https://www.siberx.org/[siberX] – Organization that delivers innovative solutions to cybersecurity training, awareness, and programming.
 
 https://cybersecurecatalyst.ca/[Rogers CyberSecure Catalyst] – A major global hub for cybersecurity training, entrepreneurship, research, policy development and public education. https://www.torontomu.ca/brampton/cybersecure/[Toronto Metropolitan University’s] national centre for training, innovation and collaboration in cybersecurity, headquartered in Brampton, Ontario
 
@@ -72,3 +63,9 @@ https://www.task.to/[Toronto Area Security Klatch (TASK)] – TASK provides a fo
 **C. Training → Keeping up to date & Explore new topics**
 
 Finding the right tools, to build out and update your personal skills and experience
+
+https://docs.aws.amazon.com/[AWS Documentation] – Learn about and find Amazon Web Services (AWS) user guides, code samples, SDKs & toolkits, tutorials, API & CLI references, and more.
+
+https://cloud.google.com/docs/[GCP Documentation] – Learn about and find Google Cloud Provider (GCP) user guides, quickstarts, tutorials, use cases, code samples, and more.
+
+https://learn.microsoft.com/en-us/azure/[Azure Documentation] - Learn about and find how to build and manage powerful applications using Microsoft Azure cloud services. Get documentation, example code, tutorials, and more.
