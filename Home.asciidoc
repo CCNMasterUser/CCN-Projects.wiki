@@ -14,12 +14,13 @@ Government of Canada information pages for newcomers
 https://cba.ca/?search=banking+for+newcomers+to+canada[Banking for Newcomers]
 Canadian Bankers Association for banking options and guidance
 
-**General Financial Assistance**
+* **General Financial Assistance**
+
 htpps://www.ontario.ca/page/ontario-works/[Ontario Works (OW)]
 
 https://www.ontario.ca/page/ontario-disability-support-program/[Ontario Disability Support Program (ODSP)]
 
-**Financial Literacy Services**
+* **Financial Literacy Services**
 
 https://www.abclifeliteracy.ca/[ABC Life Literacy Canada]
 Prosper Canada: prospercanada.org
