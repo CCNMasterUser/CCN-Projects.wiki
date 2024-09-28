@@ -71,9 +71,13 @@ https://docs.aws.amazon.com/[AWS Documentation] – Learn about and find Amazon 
 
 https://cloud.google.com/docs/[GCP Documentation] – Learn about and find Google Cloud Provider (GCP) user guides, quickstarts, tutorials, use cases, code samples, and more.
 
-https://learn.microsoft.com/en-us/azure/[Azure Documentation] - Learn about and find how to build and manage powerful applications using Microsoft Azure cloud services. Get documentation, example code, tutorials, and more.
+https://learn.microsoft.com/en-us/azure/[Azure Documentation] – Learn about and find how to build and manage powerful applications using Microsoft Azure cloud services. Get documentation, example code, tutorials, and more.
 
-https://www.getcybersafe.gc.ca/[October is Cybersecurity Awareness Month] - Canadian events and resources
-SANS Institute Training: sans.org
-Communications Security Establishment Canada (CSE) - Cybersecurity resources  https://www.cse-cst.gc.ca/en 
-Cybersecurity and Infrastructure Security Agency (CISA) - Resources for Professionals: cisa.gov
+https://www.getcybersafe.gc.ca/[October is Cybersecurity Awareness Month] – Canadian events and resources
+https://staysafeonline.org/programs/identity-management-day/[Identity Management Day] – The mission of Identity Management Day is to educate business leaders and IT decision makers on the importance of identity management and key components including governance, identity-centric security best practices, processes, and technology, with a special focus on the dangers of not properly securing identities and access credentials.
+
+httpd://wwww.sans.org/[SANS Institute] - Resources and training
+
+https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] - Canada specific cybersecurity resources
+
+https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] - USA-based resources for cybersecurity professionals
