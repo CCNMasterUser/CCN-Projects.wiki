@@ -62,6 +62,9 @@ https://cybersecurecatalyst.ca/[Rogers CyberSecure Catalyst] – A major global 
 
 https://www.task.to/[Toronto Area Security Klatch (TASK)] – TASK provides a forum for experts to encourage discussion and share expertise in understanding the latest trends and security threats facing computer networks, systems and data.
 
+----
+
+----
 
 **C. Professional Development & Training → Learn & Explore Cybersecurity topics**
 
@@ -74,6 +77,7 @@ https://cloud.google.com/docs/[GCP Documentation] – Learn about and find Googl
 https://learn.microsoft.com/en-us/azure/[Azure Documentation] – Learn about and find how to build and manage powerful applications using Microsoft Azure cloud services. Get documentation, example code, tutorials, and more.
 
 https://www.getcybersafe.gc.ca/[October is Cybersecurity Awareness Month] – Canadian events and resources
+
 https://staysafeonline.org/programs/identity-management-day/[Identity Management Day] – The mission of Identity Management Day is to educate business leaders and IT decision makers on the importance of identity management and key components including governance, identity-centric security best practices, processes, and technology, with a special focus on the dangers of not properly securing identities and access credentials.
 
 httpd://wwww.sans.org/[SANS Institute] - Resources and training
