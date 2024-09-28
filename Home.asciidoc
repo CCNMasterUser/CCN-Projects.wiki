@@ -32,10 +32,13 @@ https://www.creditcanada.com/[Credit Canada Debt Solutions]
 
 https://wwww.westnh.org/[West Neighbourhood House Financial Empowerment Program] 
 
+----
+
+----
+
 **B. Networking → Building Connections**
 
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
-
 
 https://owasp.org/www-chapter-toronto/[OWASP Toronto] - A local chapter of the Open Web Application Security Project, offering regular meetups and workshops focused on application security.
 
@@ -60,7 +63,7 @@ https://cybersecurecatalyst.ca/[Rogers CyberSecure Catalyst] – A major global 
 https://www.task.to/[Toronto Area Security Klatch (TASK)] – TASK provides a forum for experts to encourage discussion and share expertise in understanding the latest trends and security threats facing computer networks, systems and data.
 
 
-**C. Training → Learn & Explore cloud topics**
+**C. Professional Development & Training → Learn & Explore Cybersecurity topics**
 
 Finding the right tools, to build out and update your personal skills and experience
 
@@ -69,3 +72,8 @@ https://docs.aws.amazon.com/[AWS Documentation] – Learn about and find Amazon 
 https://cloud.google.com/docs/[GCP Documentation] – Learn about and find Google Cloud Provider (GCP) user guides, quickstarts, tutorials, use cases, code samples, and more.
 
 https://learn.microsoft.com/en-us/azure/[Azure Documentation] - Learn about and find how to build and manage powerful applications using Microsoft Azure cloud services. Get documentation, example code, tutorials, and more.
+
+https://www.getcybersafe.gc.ca/[October is Cybersecurity Awareness Month] - Canadian events and resources
+SANS Institute Training: sans.org
+Communications Security Establishment Canada (CSE) - Cybersecurity resources  https://www.cse-cst.gc.ca/en 
+Cybersecurity and Infrastructure Security Agency (CISA) - Resources for Professionals: cisa.gov
