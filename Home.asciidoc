@@ -192,7 +192,7 @@ Finding your tribe, your network to build out a personal and business network fo
 
 * https://defcontoronto.com/[DefCon Toronto] - A local chapter of the global DefCon group. It hosts monthly meetups for cybersecurity enthusiasts, hackers, and information security professionals.
 
-* https://hacklab.to/[HackerLab.to] - A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
+* https://hacklab.to/[HackerLab Toronto] - A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
 
 * https://www.siberx.org/[siberX] – Organization that delivers innovative solutions to cybersecurity training, awareness, and programming.
 
