@@ -104,7 +104,7 @@ Transportation Services
 
 * https://www.ttc.ca/[Toronto Transit Commission (TTC)]
 
-* https://www.mto.gov.on.ca/[Ontario Ministry of Transportation]
+* https://www.ontario.ca/page/ministry-transportation/[Ontario Ministry of Transportation]
 
 * https://www.gotransit.com/en/[Go Transit system]
 
