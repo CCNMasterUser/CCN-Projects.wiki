@@ -30,7 +30,7 @@ Housing Services
 
 * https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
 
-Employment Services - JobStart, COSTI Immigrant Services, ACCES Employment, mentoring etc.
+Employment Services - JobStart, ACCES Employment, mentoring, etc.
 
 * https://www.ontario.ca/employmentontario/[Employment Ontario (Government of Ontario)]
 
@@ -204,9 +204,9 @@ Finding your tribe, your network to build out a personal and business network fo
 
 ----
 
-**C. Professional Development & Training → Learn & Explore Cybersecurity topics**
+**C. Professional Development, Certifications, Continued Education & Training → Learn & Explore Cybersecurity topics**
 
-Finding the right tools, to build out and update your personal skills and experience
+Finding the right tools, to build out the experience and update your personal skills and expertise
 
 * https://docs.aws.amazon.com/[AWS Documentation] – Learn about and find Amazon Web Services (AWS) user guides, code samples, SDKs & toolkits, tutorials, API & CLI references, and more.
 
@@ -224,8 +224,17 @@ Finding the right tools, to build out and update your personal skills and experi
 
 * https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] – USA-based resources for cybersecurity professionals
 
-* https://www.ontario.ca/page/second-career/[Second Career Ontario (Government-funded skills training)]
+* https://www.torontosom.ca/[Toronto School of Management - Cybersecurity Program]
 
+* https://www.georgebrown.ca/[George Brown College (Cybersecurity Certificates)]
+
+* https://www.continuing.ryerson.ca/[Ryerson University Chang School of Continuing Education (Cybersecurity Certificate)]
+
+* https://www.isc2.org/[ISC2 - International Information System Security Certification Consortium] - Cybersecurity certifications - CISSP, CCSP, CC, etc.
+
+* https://www.comptia.org/[CompTIA] = Certification Programs (Security+, CySA+)
+
+* https://www.ontario.ca/page/second-career/[Second Career Ontario (Government-funded skills training)]
 ----
 
 ----
