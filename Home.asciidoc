@@ -243,9 +243,9 @@ Finding the right tools, to build out the experience and update your personal sk
 
 * https://www.cyber.gc.ca/[Canadian Centre for Cyber Security]
 
-* https://www.publicsafety.gc.ca/[Public Safety Canada (Cybersecurity Policies)]
+* https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/index-en.aspx/[Public Safety Canada - Federal Cybersecurity Policies]
 
-* https://www.ontario.ca/[Ontario Cybersecurity Strategy]
+* https://www.ontario.ca/page/cyber-security/[Ontario Cybersecurity Policies]
 ----
 
 ----
