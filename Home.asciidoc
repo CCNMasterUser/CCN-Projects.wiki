@@ -246,13 +246,14 @@ Finding the right tools, to build out the experience and update your personal sk
 * https://www.publicsafety.gc.ca/[Public Safety Canada (Cybersecurity Policies)]
 
 * https://www.ontario.ca/[Ontario Cybersecurity Strategy]
+----
 
-**E. Volunteering Opportunities to help build [Canadian] experience and connections
+----
+
+**E. Volunteering Opportunities → Build [Canadian] experience and connections**
 
 * https://canadiancybersecuritynetwork.com/cyberguardians/[CyberGuardians - Canadian Cybersecurity Network volunteering options]
  
 * https://www.volunteertoronto.ca/[Volunteer Toronto - Tech/IT-related volunteering]
-
-* https://www.cybervolunteers.ca/[Cybersecurity Volunteering Opportunities in Canada]
 
 * https://www.charityvillage.com/[CharityVillage - IT Volunteering Roles]
