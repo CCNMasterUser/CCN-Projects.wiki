@@ -82,6 +82,8 @@ Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.
 
 Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, mentoring, etc.
 
+* https://www.ymcagta.org/[YMCA Greater Toronto Area]
+
 * https://www.languagetraining.ca/[Language Training Institute (LTI)]
 
 * https://www.settlement.org/ontario/education/[Ontario Language Training (OLT)]
@@ -90,7 +92,7 @@ Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newc
 
 * https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/new-life-canada/improve-english-french.html/[LINC (Language Instruction for Newcomers to Canada) - Bilingual]
 
-* https://www.triec.ca/mentoring/[Toronto Region Immigrant Employment Council (TRIEC) (Mentorship Programs)]
+* https://www.triec.ca/mentoring/[Mentorship Programs - Toronto Region Immigrant Employment Council (TRIEC)]
 
 Childcare Services
 
