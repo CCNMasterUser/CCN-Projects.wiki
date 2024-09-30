@@ -218,11 +218,7 @@ Finding the right tools, to build out the experience and update your personal sk
 
 * https://staysafeonline.org/programs/identity-management-day/[Identity Management Day] – The mission of Identity Management Day is to educate business leaders and IT decision makers on the importance of identity management and key components including governance, identity-centric security best practices, processes, and technology, with a special focus on the dangers of not properly securing identities and access credentials.
 
-* https://wwww.sans.org/[SANS Institute] - Resources and training
-
-* https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] – Canada specific cybersecurity resources
-
-* https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] – USA-based resources for cybersecurity professionals
+* https://www.sans.org/[SANS Institute] - SysAdmin, Audit, Network, and Security (SANS) resources and training
 
 * https://www.torontosom.ca/[Toronto School of Management - Cybersecurity Program]
 
@@ -232,11 +228,31 @@ Finding the right tools, to build out the experience and update your personal sk
 
 * https://www.isc2.org/[ISC2 - International Information System Security Certification Consortium] - Cybersecurity certifications - CISSP, CCSP, CC, etc.
 
-* https://www.comptia.org/[CompTIA] = Certification Programs (Security+, CySA+)
+* https://www.comptia.org/[CompTIA] - Certification Programs (Security+, CySA+)
 
 * https://www.ontario.ca/page/second-career/[Second Career Ontario (Government-funded skills training)]
 ----
 
 ----
 
-**D.  MORE DATA here **
+**D. Government and Policy Organizations - Federal and Provincial**
+
+* https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] – Canada specific cybersecurity resources
+
+* https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] – USA-based resources for cybersecurity professionals
+
+* https://www.cyber.gc.ca/[Canadian Centre for Cyber Security]
+
+* https://www.publicsafety.gc.ca/[Public Safety Canada (Cybersecurity Policies)]
+
+* https://www.ontario.ca/[Ontario Cybersecurity Strategy]
+
+**E. Volunteering Opportunities to help build [Canadian] experience and connections
+
+* https://canadiancybersecuritynetwork.com/cyberguardians/[CyberGuardians - Canadian Cybersecurity Network volunteering options]
+ 
+* https://www.volunteertoronto.ca/[Volunteer Toronto - Tech/IT-related volunteering]
+
+* https://www.cybervolunteers.ca/[Cybersecurity Volunteering Opportunities in Canada]
+
+* https://www.charityvillage.com/[CharityVillage - IT Volunteering Roles]
