@@ -224,7 +224,7 @@ Finding the right tools, to build out the experience and update your personal sk
 
 * https://www.georgebrown.ca/[George Brown College - Cybersecurity & Technology Programs]
 
-* https://www.continuing.ryerson.ca/[Ryerson University Chang School of Continuing Education (Cybersecurity Certificate)]
+* https://continuing.torontomu.ca/[Toronto Metropolitan University Chang School of Continuing Education]
 
 * https://www.isc2.org/[ISC2 - International Information System Security Certification Consortium] - Cybersecurity certifications - CISSP, CCSP, CC, etc.
 
