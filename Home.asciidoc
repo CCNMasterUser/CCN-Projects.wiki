@@ -30,7 +30,7 @@ Housing Services
 
 * https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
 
-Employment Services - JobStart, COSTI Immigrant Services, ACCES Employment, etc.
+Employment Services - JobStart, COSTI Immigrant Services, ACCES Employment, mentoring etc.
 
 * https://www.ontario.ca/employmentontario/[Employment Ontario (Government of Ontario)]
 
@@ -40,7 +40,11 @@ Employment Services - JobStart, COSTI Immigrant Services, ACCES Employment, etc.
 
 * https://www.ontario.ca/page/ontario-immigrant-nominee-program/[Ontario Immigrant Nominee Program (OINP)]
 
-* https://www.skillsforchange.org/[Skills for Change]
+* https://www.skillsforchange.org/[Skills for Change - Cybersecurity Mentorship Program]
+
+* https://www.iwchamilton.ca/[Immigrants Working Centre (IWC) Mentorship Program]
+
+* https://www.accesemployment.ca/[ACCES Employment - IT Connections Program]
 
 Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.
 
@@ -80,7 +84,7 @@ Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.
 
 * https://www.legalaid.on.ca/legal-services/legal-clinics/[Community Legal Clinics Ontario]
 
-Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, etc.
+Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, mentoring, etc.
 
 * https://www.languagetraining.ca/[Language Training Institute (LTI)]
 
@@ -89,6 +93,8 @@ Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newc
 * https://www.eltontario.com/[English Language Training (ELT)]
 
 * https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/new-life-canada/improve-english-french.html/[LINC (Language Instruction for Newcomers to Canada) - Bilingual]
+
+* https://www.triec.ca/mentoring/[Toronto Region Immigrant Employment Council (TRIEC) (Mentorship Programs)]
 
 Childcare Services
 
@@ -217,6 +223,8 @@ Finding the right tools, to build out and update your personal skills and experi
 * https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] – Canada specific cybersecurity resources
 
 * https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] – USA-based resources for cybersecurity professionals
+
+* https://www.ontario.ca/page/second-career/[Second Career Ontario (Government-funded skills training)]
 
 ----
 
