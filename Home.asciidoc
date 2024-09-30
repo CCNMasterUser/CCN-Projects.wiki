@@ -220,9 +220,9 @@ Finding the right tools, to build out the experience and update your personal sk
 
 * https://www.sans.org/[SANS Institute] - SysAdmin, Audit, Network, and Security (SANS) resources and training
 
-* https://www.torontosom.ca/programs/[Toronto School of Management - Cybersecurity Program]
+* https://www.torontosom.ca/programs/[Toronto School of Management - Cybersecurity  & Technology Programs]
 
-* https://www.georgebrown.ca/[George Brown College (Cybersecurity Certificates)]
+* https://www.georgebrown.ca/[George Brown College - Cybersecurity & Technology Programs]
 
 * https://www.continuing.ryerson.ca/[Ryerson University Chang School of Continuing Education (Cybersecurity Certificate)]
 
