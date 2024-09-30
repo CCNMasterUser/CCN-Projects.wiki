@@ -190,7 +190,7 @@ Finding your tribe, your network to build out a personal and business network fo
 
 * https://www.wicys.org/wicys-ontario-canada-affiliate/[Women in CyberSecurity (WiCyS) Toronto Affiliate] - Organization focused on recruiting, retaining, and advancing women in cybersecurity. It offers networking events, professional development, and mentoring programs.
 
-* https://defcontoronto.com/[https://defcontoronto.com/] - A local chapter of the global DefCon group. It hosts monthly meetups for cybersecurity enthusiasts, hackers, and information security professionals.
+* https://defcontoronto.com/[DefCon Toronto] - A local chapter of the global DefCon group. It hosts monthly meetups for cybersecurity enthusiasts, hackers, and information security professionals.
 
 * https://hacklab.to/[HackerLab.to] - A hackerspace in Toronto where members can learn, share, and collaborate on cybersecurity and tech projects.
 
@@ -220,7 +220,7 @@ Finding the right tools, to build out the experience and update your personal sk
 
 * https://www.sans.org/[SANS Institute] - SysAdmin, Audit, Network, and Security (SANS) resources and training
 
-* https://www.torontosom.ca/[Toronto School of Management - Cybersecurity Program]
+* https://www.torontosom.ca/programs/[Toronto School of Management - Cybersecurity Program]
 
 * https://www.georgebrown.ca/[George Brown College (Cybersecurity Certificates)]
 
