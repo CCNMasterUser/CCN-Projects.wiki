@@ -10,7 +10,11 @@ _The main CyberPath phases are:_
 ----
 **NEWCOMERS - Information specific to Canadian newcomers.**
 
-* __Settlement Services
+**A. Settlement → Arrival & Integration**
+
+The services available to individuals starting to integrate into their new environment.
+
+* **Settlement Services**
 
 * https://www.costi.org/[COSTI Immigrant Services] 
 
@@ -25,7 +29,13 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://cba.ca/?search=banking+for+newcomers+to+canada[Banking for Newcomers] - Canadian Bankers Association information for banking options and guidance
 
-* __Housing Services
+* **General Financial Assistance**
+
+https://www.ontario.ca/page/ontario-works/[Ontario Works (OW)] - Finding information about financial assistance, benefits and employment assistance available through the OW program
+
+https://www.ontario.ca/page/ontario-disability-support-program/[Ontario Disability Support Program (ODSP)] - Finding information about income support, benefits for health costs and other disability supports from ODSP
+
+* **Housing Services**
 
 * https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
 
@@ -37,7 +47,7 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
 
-* __Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.
+* **Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.**
 
 * https://www.ontario.ca/page/ministry-education/[Ontario Ministry of Education]
 
@@ -59,7 +69,7 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.georgebrown.ca/[George Brown College]
 
-* __Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.
+* **Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.**
 
 * https://www.legalaid.on.ca/[Legal Aid Ontario]
 
@@ -71,7 +81,7 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.legalaid.on.ca/legal-services/legal-clinics/[Community Legal Clinics Ontario]
 
-* __Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, mentoring, etc.
+* **Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, mentoring, etc.**
 
 * https://www.ymcagta.org/[YMCA Greater Toronto Area]
 
@@ -85,13 +95,13 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.triec.ca/mentoring/[Mentorship Programs - Toronto Region Immigrant Employment Council (TRIEC)]
 
-* __Childcare Services
+* **Childcare Services**
 
 * https://www.ontario.ca/page/ministry-children-community-and-social-services/[Ontario Ministry of Children and Youth Services]
 
 * https://www.toronto.ca/community-people/children-parenting//[Toronto Children, Youth, Parents and Seniors Services]
 
-* __Transportation Services
+* **Transportation Services**
 
 * https://www.ttc.ca/[Toronto Transit Commission (TTC)]
 
@@ -99,7 +109,7 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.gotransit.com/en/[Go Transit system]
 
-* __Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services, etc.
+* **Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services, etc.**
 
 * https://www.ontario.ca/page/apply-ohip-and-get-health-card/[Ontario Health Insurance Plan (OHIP)]
 
@@ -113,7 +123,7 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.ontario.ca/page/community-health-centres/[Community Health Centres]
 
-* __Women Services
+* **Women Organizations and Services**
 
 * https://www.newcomerwomen.org/[Newcomer Women’s Services Toronto (NEW)]
 
@@ -125,19 +135,6 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://www.schliferclinic.com/[Barbra Schlifer Commemorative Clinic (Legal and Counseling Services for Women)]
 
-----
-
-----
-**A. Settlement → Arrival & Integration**
-
-The services available to individuals arriving to GTA and starting to integrate into their new environment.
-
-* **General Financial Assistance**
-
-https://www.ontario.ca/page/ontario-works/[Ontario Works (OW)] - Finding information about financial assistance, benefits and employment assistance available through the OW program
-
-https://www.ontario.ca/page/ontario-disability-support-program/[Ontario Disability Support Program (ODSP)] - Finding information about income support, benefits for health costs and other disability supports from ODSP
-
 * **Financial & Other Literacy Services**
 
 https://www.abclifeliteracy.ca/[ABC Life Literacy Canada]
@@ -148,7 +145,7 @@ https://www.abcmoneymatters.ca/[Money Matters Canada]
 
 https://www.creditcanada.com/[Credit Canada Debt Solutions]
 
-https://www.westnh.org/[West Neighbourhood House Financial Empowerment Program] 
+https://www.westnh.org/[West Neighbourhood House Financial Empowerment Program]
 
 ----
 
