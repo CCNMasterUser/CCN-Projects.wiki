@@ -29,13 +29,13 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://cba.ca/?search=banking+for+newcomers+to+canada[Banking for Newcomers] - Canadian Bankers Association information for banking options and guidance
 
-* **General Financial Assistance**
+**_General Financial Assistance_**
 
 https://www.ontario.ca/page/ontario-works/[Ontario Works (OW)] - Finding information about financial assistance, benefits and employment assistance available through the OW program
 
 https://www.ontario.ca/page/ontario-disability-support-program/[Ontario Disability Support Program (ODSP)] - Finding information about income support, benefits for health costs and other disability supports from ODSP
 
-* **Housing Services**
+**_Housing Services_**
 
 * https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
 
@@ -47,7 +47,7 @@ https://www.ontario.ca/page/ontario-disability-support-program/[Ontario Disabili
 
 * https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
 
-* **Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.**
+**_Education Services_** - _District School Boards, ESL Programs, Seneca College Bridging Programs, etc._
 
 * https://www.ontario.ca/page/ministry-education/[Ontario Ministry of Education]
 
