@@ -254,6 +254,8 @@ Government resources - policies, cybersecurity updates and information, federal,
 
 * https://www.csagroup.org/standards/areas-of-focus/information-communication-technology/[CSA ICT] - Information and Comunication Technology focus area
 
+* https://www.csagroup.org/standards/areas-of-focus/[CSA Focus Areas]
+
 * https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/index-en.aspx/[Public Safety Canada - Federal Cybersecurity Policies]
 
 * https://www.ontario.ca/page/cyber-security/[Ontario Cybersecurity Policies]
