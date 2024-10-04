@@ -240,11 +240,15 @@ Finding the right tools, to build out the experience and update your personal sk
 ----
 **E. Government and Policy Organizations - Federal and Provincial**
 
+Government resources - policies, cybersecurity updates and information, federal, provincial and North American specific
+
 * https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] – Canada specific cybersecurity resources
 
 * https://www.cisa.gov/[Cybersecurity and Infrastructure Security Agency (CISA)] – USA-based resources for cybersecurity professionals
 
-* https://www.cyber.gc.ca/[Canadian Centre for Cyber Security]
+* https://www.cyber.gc.ca/[Canadian Centre for Cyber Security] - NIST equivalent for Canadian cybersecurity
+
+* https://www.nist.gov/cybersecurity/[USA National Institute of Standards and Technology]
 
 * https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/index-en.aspx/[Public Safety Canada - Federal Cybersecurity Policies]
 
