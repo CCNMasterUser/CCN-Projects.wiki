@@ -4,9 +4,13 @@ CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity res
 
 _Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information._
 
-**NEWCOMERS - Information specific primarily to Canadian newcomers.**
+_The main CyberPath phases are:_
+----
 
-Settlement Services
+----
+**NEWCOMERS - Information specific to Canadian newcomers.**
+
+* __Settlement Services
 
 * https://www.costi.org/[COSTI Immigrant Services] 
 
@@ -21,7 +25,7 @@ https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Governme
 
 * https://cba.ca/?search=banking+for+newcomers+to+canada[Banking for Newcomers] - Canadian Bankers Association information for banking options and guidance
 
-Housing Services
+* __Housing Services
 
 * https://www.torontohousinghelp.ca/[The Housing Help Centre, Toronto Community Housing]
 
@@ -33,23 +37,7 @@ Housing Services
 
 * https://www.salvationarmy.ca/housing/[Salvation Army Housing Services]
 
-Employment Services - JobStart, ACCES Employment, mentoring, etc.
-
-* https://www.ontario.ca/employmentontario/[Employment Ontario (Government of Ontario)]
-
-* https://www.toronto.ca/community-people/employment-social-support/[City of Toronto Employment and Financial Support]
-
-* https://www.triec.ca/[Toronto Region Immigrant Employment Council (TRIEC)]
-
-* https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp/[Ontario Immigrant Nominee Program (OINP)]
-
-* https://www.skillsforchange.org/[Skills for Change - Cybersecurity Mentorship Program]
-
-* https://www.iwchamilton.ca/[Immigrants Working Centre (IWC) Mentorship Program]
-
-* https://www.accesemployment.ca/[ACCES Employment - IT Connections Program]
-
-Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.
+* __Education Services - District School Boards, ESL Programs, Seneca College Bridging Programs, etc.
 
 * https://www.ontario.ca/page/ministry-education/[Ontario Ministry of Education]
 
@@ -71,7 +59,7 @@ Education Services - District School Boards, ESL Programs, Seneca College Bridgi
 
 * https://www.georgebrown.ca/[George Brown College]
 
-Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.
+* __Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.
 
 * https://www.legalaid.on.ca/[Legal Aid Ontario]
 
@@ -83,7 +71,7 @@ Legal Services & Assistance: Legal Aid Ontario, FCJ Refugee Centre, etc.
 
 * https://www.legalaid.on.ca/legal-services/legal-clinics/[Community Legal Clinics Ontario]
 
-Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, mentoring, etc.
+* __Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newcomer Office, Toronto Language Training Centre, mentoring, etc.
 
 * https://www.ymcagta.org/[YMCA Greater Toronto Area]
 
@@ -97,13 +85,13 @@ Social Integration Services - YMCA of Greater Toronto, CultureLink, Toronto Newc
 
 * https://www.triec.ca/mentoring/[Mentorship Programs - Toronto Region Immigrant Employment Council (TRIEC)]
 
-Childcare Services
+* __Childcare Services
 
 * https://www.ontario.ca/page/ministry-children-community-and-social-services/[Ontario Ministry of Children and Youth Services]
 
 * https://www.toronto.ca/community-people/children-parenting//[Toronto Children, Youth, Parents and Seniors Services]
 
-Transportation Services
+* __Transportation Services
 
 * https://www.ttc.ca/[Toronto Transit Commission (TTC)]
 
@@ -111,7 +99,7 @@ Transportation Services
 
 * https://www.gotransit.com/en/[Go Transit system]
 
-Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services, etc.
+* __Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital, Access Alliance Multicultural Health and Community Services, etc.
 
 * https://www.ontario.ca/page/apply-ohip-and-get-health-card/[Ontario Health Insurance Plan (OHIP)]
 
@@ -125,7 +113,7 @@ Mental & Healthcare Services - Toronto Central LHIN, Women’s College Hospital,
 
 * https://www.ontario.ca/page/community-health-centres/[Community Health Centres]
 
-Women Services
+* __Women Services
 
 * https://www.newcomerwomen.org/[Newcomer Women’s Services Toronto (NEW)]
 
@@ -137,13 +125,6 @@ Women Services
 
 * https://www.schliferclinic.com/[Barbra Schlifer Commemorative Clinic (Legal and Counseling Services for Women)]
 
-----
-
-----
-----
-
-----
-_The main CyberPath phases are:_
 ----
 
 ----
@@ -174,12 +155,27 @@ https://www.westnh.org/[West Neighbourhood House Financial Empowerment Program]
 ----
 **B. Job Portals and Employment Search**
 
+Finding employment and access to employment services, mentoring - CCN, JobStart, LinkedIn, ACCES Employment, etc.
+
 * https://canadiancybersecuritynetwork.com/find-a-job/[Canadian Cybersecurity Network Job Portal] - Job portal and cybersecurity employment opportunities
 
 * https://www.linkedin.com/jobs/[LinkedIn Jobs board]
 
-* https://www.lifeshack.com/[LifeShack] - AI-powered job search engine (paid service, after 14 days free trial)
+* https://www.ontario.ca/employmentontario/[Employment Ontario (Government of Ontario)]
 
+* https://www.toronto.ca/community-people/employment-social-support/[City of Toronto Employment and Financial Support]
+
+* https://www.triec.ca/[Toronto Region Immigrant Employment Council (TRIEC)]
+
+* https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp/[Ontario Immigrant Nominee Program (OINP)]
+
+* https://www.skillsforchange.org/[Skills for Change - Cybersecurity Mentorship Program]
+
+* https://www.iwchamilton.ca/[Immigrants Working Centre (IWC) Mentorship Program]
+
+* https://www.accesemployment.ca/[ACCES Employment - IT Connections Program]
+
+* https://www.lifeshack.com/[LifeShack] - AI-powered job search engine (paid service, after 14 days free trial)
 ----
 
 ----
