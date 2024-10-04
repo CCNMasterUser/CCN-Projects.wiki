@@ -14,7 +14,7 @@ _The main CyberPath phases are:_
 
 The services available to individuals starting to integrate into their new environment.
 
-* **Settlement Services**
+**_Settlement Services_**
 
 * https://www.costi.org/[COSTI Immigrant Services] 
 
