@@ -248,7 +248,7 @@ Government resources - policies, cybersecurity updates and information, federal,
 
 * https://www.cyber.gc.ca/[Canadian Centre for Cyber Security] - NIST equivalent for Canadian cybersecurity
 
-* https://www.nist.gov/cybersecurity/[USA National Institute of Standards and Technology]
+* https://www.nist.gov/cybersecurity/[NIST] - USA National Institute of Standards and Technology
 
 * https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/index-en.aspx/[Public Safety Canada - Federal Cybersecurity Policies]
 
