@@ -4,7 +4,7 @@ CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity res
 
 _Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information._
 
-**NEWCOMERS - Information specific to Canadian newcomers.**
+**NEWCOMERS - Information specific primarily to Canadian newcomers.**
 
 Settlement Services
 
@@ -17,6 +17,9 @@ Settlement Services
 * https://www.tno-toronto.org/[The Neighbourhood Organization (TNO)]
 
 * https://www.canada.ca/en/employment-social-development/services/sin/qualify.html/[Social Insurance Number]
+https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Government of Canada information pages for newcomers
+
+* https://cba.ca/?search=banking+for+newcomers+to+canada[Banking for Newcomers] - Canadian Bankers Association information for banking options and guidance
 
 Housing Services
 
@@ -146,11 +149,7 @@ _The main CyberPath phases are:_
 ----
 **A. Settlement → Arrival & Integration**
 
-The process of newcomers arriving and starting to integrate into their new environment.
-
-https://ircc.canada.ca/english/newcomers/services/[Newcomer Services] - Government of Canada information pages for newcomers
-
-https://cba.ca/?search=banking+for+newcomers+to+canada[Banking for Newcomers] - Canadian Bankers Association information for banking options and guidance
+The services available to individuals arriving to GTA and starting to integrate into their new environment.
 
 * **General Financial Assistance**
 
@@ -173,8 +172,18 @@ https://www.westnh.org/[West Neighbourhood House Financial Empowerment Program]
 ----
 
 ----
+**B. Job Portals and Employment Search**
 
-**B. Networking → Building Connections**
+* https://canadiancybersecuritynetwork.com/find-a-job/[Canadian Cybersecurity Network Job Portal] - Job portal and cybersecurity employment opportunities
+
+* https://www.linkedin.com/jobs/[LinkedIn Jobs board]
+
+* https://www.lifeshack.com/[LifeShack] - AI-powered job search engine (paid service, after 14 days free trial)
+
+----
+
+----
+**C. Networking → Building Connections**
 
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
 
@@ -203,8 +212,7 @@ Finding your tribe, your network to build out a personal and business network fo
 ----
 
 ----
-
-**C. Professional Development, Certifications, Continued Education & Training → Learn & Explore Cybersecurity topics**
+**D. Professional Development, Certifications, Continued Education & Training → Learn & Explore Cybersecurity topics**
 
 Finding the right tools, to build out the experience and update your personal skills and expertise
 
@@ -231,11 +239,11 @@ Finding the right tools, to build out the experience and update your personal sk
 * https://www.comptia.org/[CompTIA] - Certification Programs (Security+, CySA+)
 
 * https://www.ontario.ca/page/second-career/[Second Career Ontario (Government-funded skills training)]
-----
 
 ----
 
-**D. Government and Policy Organizations - Federal and Provincial**
+----
+**E. Government and Policy Organizations - Federal and Provincial**
 
 * https://www.cse-cst.gc.ca/en/[Communications Security Establishment Canada (CSE)] – Canada specific cybersecurity resources
 
@@ -246,11 +254,11 @@ Finding the right tools, to build out the experience and update your personal sk
 * https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/index-en.aspx/[Public Safety Canada - Federal Cybersecurity Policies]
 
 * https://www.ontario.ca/page/cyber-security/[Ontario Cybersecurity Policies]
-----
 
 ----
 
-**E. Volunteering Opportunities → Build [Canadian] experience and connections**
+----
+**F. Volunteering Opportunities → Build [Canadian] experience and connections**
 
 * https://canadiancybersecuritynetwork.com/cyberguardians/[CyberGuardians - Canadian Cybersecurity Network volunteering options]
  
