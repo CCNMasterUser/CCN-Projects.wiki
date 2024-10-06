@@ -4,8 +4,17 @@ CCN CyberPath GTA is a https://www.canadiancybersecuritynetwork.com[Canadian Cyb
 
 _Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information._
 
-_The main CyberPath phases are:_
-----
+_The main CyberPath phases are:
+
+
+
+A. Settlement - Arrival & Integration
+B. Find a Job - Job Portal & Assistance
+C. Grow your Tribe - Network
+D. Learn - Grow Adapt
+E. Stay on Top - Government & Legislation
+F. Volunteer - Build Experience & Connections
+
 
 ----
 **NEWCOMERS - Information specific to Canadian newcomers.**
@@ -152,7 +161,7 @@ https://www.westnh.org/[West Neighbourhood House Financial Empowerment Program]
 ----
 
 ----
-**B. Job Portals and Career Development**
+**B. Find a Job - Job Portal & Assistance**
 
 Finding employment and access to employment services, mentoring - CCN, JobStart, LinkedIn, ACCES Employment, etc.
 
@@ -182,7 +191,7 @@ Finding employment and access to employment services, mentoring - CCN, JobStart,
 ----
 
 ----
-**C. Networking → Building Connections**
+**C. Grow your Tribe - Network**
 
 Finding your tribe, your network to build out a personal and business network for advice learning and direction
 
@@ -213,7 +222,7 @@ Finding your tribe, your network to build out a personal and business network fo
 ----
 
 ----
-**D. Professional Development, Certifications, Continued Education & Training → Learn & Explore Cybersecurity topics**
+**D. Learn - Grow Adapt**
 
 Finding the right tools, to build out the experience and update your personal skills and expertise
 
@@ -244,7 +253,7 @@ Finding the right tools, to build out the experience and update your personal sk
 ----
 
 ----
-**E. Government and Policy Organizations - Federal and Provincial**
+**E. Stay on Top - Government & Legislation**
 
 Government resources - policies, cybersecurity updates and information, federal, provincial and North American specific
 
@@ -269,7 +278,7 @@ Government resources - policies, cybersecurity updates and information, federal,
 ----
 
 ----
-**F. Volunteering Opportunities → Build [Canadian] experience and connections**
+**F. Volunteer - Build Experience & Connections**
 
 * https://canadiancybersecuritynetwork.com/cyberguardians/[CyberGuardians - Canadian Cybersecurity Network volunteering options]
  
