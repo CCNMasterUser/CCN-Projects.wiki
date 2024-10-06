@@ -1,3 +1,126 @@
+# **CCN GTA CyberPaths**
+
+CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity resources in the Greater Toronto Area (GTA). It provides individuals at different stages of their careers or arrival in Toronto, including new immigrants, with access to various city and community services across the GTA. The program is designed to help participants grow their cybersecurity careers through city services (immigration, business services), networking, education, certification, mentoring, and more. The initiative is planned to be expanded to other cities under names like "CCN CyberPath Calgary" and "CCN CyberPath Edmonton."
+
+*Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information.*
+
+## **CyberPath Phases**
+
+---
+
+### **Newcomers - Information Specific to Canadian Newcomers**
+
+#### **A. Settlement → Arrival & Integration**
+
+The services available to individuals starting to integrate into their new environment.
+
+**Settlement Services:**
+
+- [COSTI Immigrant Services](https://www.costi.org/)
+- [Settlement.Org](https://www.settlement.org/)
+- [Centre for Immigrant and Community Services (CICS)](https://www.cicscanada.com/)
+- [The Neighbourhood Organization (TNO)](https://www.tno-toronto.org/)
+- [Social Insurance Number](https://www.canada.ca/en/employment-social-development/services/sin/qualify.html)
+- [Newcomer Services - Government of Canada](https://ircc.canada.ca/english/newcomers/services/)
+
+**General Financial Assistance:**
+
+- [Ontario Works (OW)](https://www.ontario.ca/page/ontario-works/) - Financial assistance, benefits, and employment assistance through OW.
+- [Ontario Disability Support Program (ODSP)](https://www.ontario.ca/page/ontario-disability-support-program/) - Information about income support, benefits for health costs, and disability supports.
+
+**Housing Services:**
+
+- [The Housing Help Centre, Toronto Community Housing](https://www.torontohousinghelp.ca/)
+- [Housing Connections (City of Toronto)](https://www.toronto.ca/housing/)
+- [Ontario Non-Profit Housing Association (ONPHA)](https://www.onpha.on.ca/)
+- [Habitat for Humanity GTA](https://www.habitatgta.ca/)
+- [Salvation Army Housing Services](https://www.salvationarmy.ca/housing/)
+
+**Education Services:**
+
+- [Ontario Ministry of Education](https://www.ontario.ca/page/ministry-education/)
+- [French Language Education - Ontario Ministry of Education](https://www.ontario.ca/page/french-language-education/)
+- [Ontario School Boards Information](https://www.ontario.ca/page/regional-offices-school-boards/)
+- [Toronto District School Board (TDSB)](https://www.tdsb.on.ca/)
+- [Toronto Catholic District School Board (TCDSB)](https://www.tcdsb.org/)
+- [York Region District School Board (YRDSB)](https://www2.yrdsb.ca/)
+- [Peel District School Board (PDSB)](https://www.peelschools.org/)
+- [Durham District School Board (DDSB)](https://www.ddsb.ca/en/index.aspx/)
+- [Seneca College](https://www.senecacollege.ca/)
+- [George Brown College](https://www.georgebrown.ca/)
+
+**Legal Services & Assistance:**
+
+- [Legal Aid Ontario](https://www.legalaid.on.ca/)
+- [City of Toronto - Legal Help & Services](https://www.toronto.ca/community-people/housing-shelter/rental-housing-tenant-information/find-legal-help/)
+- [Refugee Law Office (RLO)](https://www.legalaid.on.ca/legal-services/refugee-law-office/)
+- [Ontario Justice Education Network (OJEN)](https://www.ojen.ca/)
+- [Community Legal Clinics Ontario](https://www.legalaid.on.ca/legal-services/legal-clinics/)
+- [FCJ Refugee Centre](https://www.fcjrefugeecentre.org//)
+
+---
+
+### **Job Portals and Career Development**
+
+Finding employment and access to employment services, mentoring - CCN, JobStart, LinkedIn, ACCES Employment, etc.
+
+- [Canadian Cybersecurity Network Job Portal](https://canadiancybersecuritynetwork.com/find-a-job/) - Job portal and cybersecurity employment opportunities.
+- [City of Toronto Job Opportunities](https://jobs.toronto.ca/jobsatcity/)
+- [Indeed Jobs](https://ca.indeed.com/)
+- [LinkedIn Jobs board](https://www.linkedin.com/jobs/)
+- [Employment Ontario (Government of Ontario)](https://www.ontario.ca/employmentontario/)
+- [City of Toronto Employment and Financial Support](https://www.toronto.ca/community-people/employment-social-support/)
+
+---
+
+### **Networking → Building Connections**
+
+Finding your network to build out a personal and business network for advice, learning, and direction.
+
+- [OWASP Toronto](https://owasp.org/www-chapter-toronto/)
+- [ISACA Toronto](https://engage.isaca.org/torontochapter/home)
+- [Bsides Toronto](https://www.bsidesto.ca/)
+- [ISC2 Toronto](https://isc2chapter-toronto.ca/)
+- [Leading Cyber Ladies Toronto](https://www.meetup.com/Cyber-Ladies-Toronto/)
+- [Women in CyberSecurity (WiCyS) Toronto Affiliate](https://www.wicys.org/wicys-ontario-canada-affiliate/)
+- [DefCon Toronto](https://defcontoronto.com/)
+- [HackerLab Toronto](https://hacklab.to/)
+- [siberX](https://www.siberx.org/)
+
+---
+
+### **Professional Development, Certifications, Continued Education & Training**
+
+Finding the right tools to build experience and update your personal skills and expertise.
+
+- [AWS Documentation](https://docs.aws.amazon.com/)
+- [GCP Documentation](https://cloud.google.com/docs/)
+- [Azure Documentation](https://learn.microsoft.com/en-us/azure/)
+- [Cybersecurity Awareness Month - October](https://www.getcybersafe.gc.ca/)
+- [Identity Management Day](https://staysafeonline.org/programs/identity-management-day/)
+
+---
+
+### **Government and Policy Organizations - Federal and Provincial**
+
+Government resources - policies, cybersecurity updates and information, federal, provincial, and North American specific.
+
+- [Communications Security Establishment Canada (CSE)](https://www.cse-cst.gc.ca/en/)
+- [Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/)
+- [Canadian Centre for Cyber Security](https://www.cyber.gc.ca/)
+- [NIST](https://www.nist.gov/cybersecurity/)
+- [Canadian Standards Association Group (CSA)](https://www.csagroup.org/standards/areas-of-focus/information-communication-technology/)
+
+---
+
+### **Volunteering Opportunities**
+
+Building Canadian experience and connections.
+
+- [CyberGuardians - Canadian Cybersecurity Network volunteering options](https://canadiancybersecuritynetwork.com/cyberguardians/)
+- [Volunteer Toronto - Tech/IT-related volunteering](https://www.volunteertoronto.ca/)
+- [CharityVillage - IT Volunteering Roles](https://www.charityvillage.com/)
+
 **CCN GTA CYBERPATHS**
 
 CCN CyberPath GTA is a project aimed at defining a roadmap for cybersecurity resources in the Greater Toronto Area (GTA). It provides individuals at different stages of their career or arrival in Toronto, including new immigrants, with access to various city and community services across the GTA. The program is designed to help participants grow their cybersecurity careers through city services (immigration, business services), networking, education, certification, mentoring, and more. The initiative is planned to be expanded to other cities under names like "CCN CyberPath Calgary" and "CCN CyberPath Edmonton."
