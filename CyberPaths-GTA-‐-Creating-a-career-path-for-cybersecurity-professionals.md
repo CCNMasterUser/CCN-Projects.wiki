@@ -1,4 +1,4 @@
-<h1>CCN GTA CYBERPATHS</h1>
+![Cyberpaths logo](https://raw.githubusercontent.com/CCNMasterUser/CCN-Projects/refs/heads/main/ad1f2573-f106-410d-8c87-65befcf7e64a.webp)<h1>CCN GTA CYBERPATHS</h1>
 
 <p>CCN CyberPath GTA is a <a href="https://www.canadiancybersecuritynetwork.com" target="_blank">Canadian Cybersecurity Network</a> pilot project aimed at defining a roadmap for cybersecurity resources in the Greater Toronto Area (GTA). It provides individuals at different stages of their career or arrival in Toronto, including new immigrants, with access to various city and community services across the GTA. The program is designed to help participants grow their cybersecurity careers through city services (immigration, business services), networking, education, certification, mentoring, and more. The initiative is planned to be expanded to other cities under names like "CCN CyberPath Calgary" and "CCN CyberPath Edmonton."</p>
 
