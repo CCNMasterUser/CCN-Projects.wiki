@@ -158,6 +158,10 @@ Finding employment and access to employment services, mentoring - CCN, JobStart,
 
 * https://canadiancybersecuritynetwork.com/find-a-job/[Canadian Cybersecurity Network Job Portal] - Job portal and cybersecurity employment opportunities
 
+* https://jobs.toronto.ca/jobsatcity/[City of Toronto Job Opportunities]
+
+* https://ca.indeed.com/[Indeed Jobs]
+
 * https://www.linkedin.com/jobs/[LinkedIn Jobs board]
 
 * https://www.ontario.ca/employmentontario/[Employment Ontario (Government of Ontario)]
