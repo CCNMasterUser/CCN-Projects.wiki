@@ -270,3 +270,7 @@ Government resources - policies, cybersecurity updates and information, federal,
 * https://www.volunteertoronto.ca/[Volunteer Toronto - Tech/IT-related volunteering]
 
 * https://www.charityvillage.com/[CharityVillage - IT Volunteering Roles]
+
+------
+
+Disclaimer: The organizations listed on this page are provided for information purposes only. Canadian Cybersecurity Network (CCN) does not endorse, sponsor, or have any affiliation with these organizations, nor do we guarantee the accuracy or completeness of the information provided. This list is intended to serve as a resource and should not be construed as an endorsement or recommendation by CCN."
