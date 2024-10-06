@@ -4,7 +4,7 @@
 
 <p>Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information.</p>
 
-<h2>Main CyberPath Phases:</h2>
+<h2>Main CyberPath Phases</h2>
 <ul>
     <li><a href="#settlement">A. Settlement - Arrival & Integration</a></li>
     <li><a href="#find-a-job">B. Find a Job - Job Portal & Assistance</a></li>
@@ -17,17 +17,49 @@
 <h2 id="settlement">A. Settlement - Arrival & Integration</h2>
 <p>NEWCOMERS - Information specific to Canadian newcomers.</p>
 <p>The services available to individuals starting to integrate into their new environment.</p>
-<p><strong>Settlement Services</strong></p>
+
+<h3>Settlement Services</h3>
 <ul>
     <li><a href="https://www.costi.org/" target="_blank">COSTI Immigrant Services</a></li>
     <li><a href="https://www.settlement.org/" target="_blank">Settlement.Org</a></li>
     <li><a href="https://www.cicscanada.com/" target="_blank">Centre for Immigrant and Community Services (CICS)</a></li>
     <li><a href="https://www.tno-toronto.org/" target="_blank">The Neighbourhood Organization (TNO)</a></li>
-    <li><a href="https://www.canada.ca/en/employment-social-development/services/sin/qualify.html/" target="_blank">Social Insurance Number</a></li>
+    <li><a href="https://www.canada.ca/en/employment-social-development/services/sin/qualify.html" target="_blank">Social Insurance Number</a></li>
+    <li><a href="https://ircc.canada.ca/english/newcomers/services/" target="_blank">Newcomer Services</a> - Government of Canada information pages for newcomers</li>
+    <li><a href="https://cba.ca/?search=banking+for+newcomers+to+canada" target="_blank">Banking for Newcomers</a> - Canadian Bankers Association information for banking options and guidance</li>
+</ul>
+
+<h3>General Financial Assistance</h3>
+<ul>
+    <li><a href="https://www.ontario.ca/page/ontario-works/" target="_blank">Ontario Works (OW)</a> - Finding information about financial assistance, benefits and employment assistance available through the OW program</li>
+    <li><a href="https://www.ontario.ca/page/ontario-disability-support-program/" target="_blank">Ontario Disability Support Program (ODSP)</a> - Finding information about income support, benefits for health costs and other disability supports from ODSP</li>
+</ul>
+
+<h3>Housing Services</h3>
+<ul>
+    <li><a href="https://www.torontohousinghelp.ca/" target="_blank">The Housing Help Centre, Toronto Community Housing</a></li>
+    <li><a href="https://www.toronto.ca/housing/" target="_blank">Housing Connections (City of Toronto)</a></li>
+    <li><a href="https://www.onpha.on.ca/" target="_blank">Ontario Non-Profit Housing Association (ONPHA)</a></li>
+    <li><a href="https://www.habitatgta.ca/" target="_blank">Habitat for Humanity GTA</a></li>
+    <li><a href="https://www.salvationarmy.ca/housing/" target="_blank">Salvation Army Housing Services</a></li>
+</ul>
+
+<h3>Education Services</h3>
+<p>District School Boards, ESL Programs, Seneca College Bridging Programs, etc.</p>
+<ul>
+    <li><a href="https://www.ontario.ca/page/ministry-education/" target="_blank">Ontario Ministry of Education</a></li>
+    <li><a href="https://www.ontario.ca/page/french-language-education/" target="_blank">Ontario Ministry of Education - French Language Education</a></li>
+    <li><a href="https://www.ontario.ca/page/regional-offices-school-boards/" target="_blank">Ontario School Boards Information</a></li>
+    <li><a href="https://www.tdsb.on.ca/" target="_blank">Toronto District School Board (TDSB)</a></li>
+    <li><a href="https://www.tcdsb.org/" target="_blank">Toronto Catholic District School Board (TCDSB)</a></li>
+    <li><a href="https://www2.yrdsb.ca/" target="_blank">York Region District School Board (YRDSB)</a></li>
+    <li><a href="https://www.peelschools.org/" target="_blank">Peel District School Board (PDSB)</a></li>
+    <li><a href="https://www.ddsb.ca/en/index.aspx/" target="_blank">Durham District School Board (DDSB)</a></li>
 </ul>
 
 <h2 id="find-a-job">B. Find a Job - Job Portal & Assistance</h2>
 <p>Finding employment and access to employment services, mentoring - CCN, JobStart, LinkedIn, ACCES Employment, etc.</p>
+
 <ul>
     <li><a href="https://canadiancybersecuritynetwork.com/find-a-job/" target="_blank">Canadian Cybersecurity Network Job Portal</a> - Job portal and cybersecurity employment opportunities</li>
     <li><a href="https://jobs.toronto.ca/jobsatcity/" target="_blank">City of Toronto Job Opportunities</a></li>
@@ -36,16 +68,17 @@
 
 <h2 id="network">C. Grow your Tribe - Network</h2>
 <p>Finding your tribe, your network to build out a personal and business network for advice learning and direction.</p>
+
 <ul>
     <li><a href="https://owasp.org/www-chapter-toronto/" target="_blank">OWASP Toronto</a> - A local chapter of the Open Web Application Security Project, offering regular meetups and workshops focused on application security.</li>
     <li><a href="https://engage.isaca.org/torontochapter/home" target="_blank">ISACA Toronto</a> - Resources, networking opportunities, and certifications for IT governance, risk management, and cybersecurity professionals.</li>
 </ul>
 
 <h2 id="learn">D. Learn - Grow Adapt</h2>
-<p>Finding the right tools, to build out the experience and update your personal skills and expertise.</p>
+<p>Finding the right tools to build out the experience and update your personal skills and expertise.</p>
 <ul>
-    <li><a href="https://docs.aws.amazon.com/" target="_blank">AWS Documentation</a> – Learn about and find Amazon Web Services (AWS) user guides, code samples, SDKs & toolkits, tutorials, API & CLI references, and more.</li>
-    <li><a href="https://cloud.google.com/docs/" target="_blank">GCP Documentation</a> – Learn about and find Google Cloud Provider (GCP) user guides, quickstarts, tutorials, use cases, code samples, and more.</li>
+    <li><a href="https://docs.aws.amazon.com/" target="_blank">AWS Documentation</a> – Learn about Amazon Web Services (AWS) user guides, code samples, SDKs & toolkits, tutorials, API & CLI references, and more.</li>
+    <li><a href="https://cloud.google.com/docs/" target="_blank">GCP Documentation</a> – Learn about Google Cloud Provider (GCP) user guides, quickstarts, tutorials, use cases, and more.</li>
 </ul>
 
 <h2 id="government">E. Stay on Top - Government & Legislation</h2>
@@ -62,4 +95,4 @@
     <li><a href="https://www.volunteertoronto.ca/" target="_blank">Volunteer Toronto - Tech/IT-related volunteering</a></li>
 </ul>
 
-<p>Disclaimer: The organizations listed on this page are provided for information purposes only. Canadian Cybersecurity Network (CCN) does not endorse, sponsor, or have any affiliation with these organizations, nor do we guarantee the accuracy or completeness of the information provided. This list is intended to serve as a resource and should not be construed as an endorsement or recommendation by CCN.</p>
+<p>Disclaimer: The organizations listed on this page are provided for information purposes only. Canadian Cybersecurity Network (CCN) does not endorse, sponsor, or have any
