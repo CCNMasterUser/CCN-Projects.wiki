@@ -152,7 +152,7 @@ https://www.westnh.org/[West Neighbourhood House Financial Empowerment Program]
 ----
 
 ----
-**B. Job Portals and Employment Search**
+**B. Job Portals and Career Development**
 
 Finding employment and access to employment services, mentoring - CCN, JobStart, LinkedIn, ACCES Employment, etc.
 
@@ -203,6 +203,8 @@ Finding your tribe, your network to build out a personal and business network fo
 * https://cybersecurecatalyst.ca/[Rogers CyberSecure Catalyst] – A major global hub for cybersecurity training, entrepreneurship, research, policy development and public education. https://www.torontomu.ca/brampton/cybersecure/[Toronto Metropolitan University’s] national centre for training, innovation and collaboration in cybersecurity, headquartered in Brampton, Ontario
 
 * https://www.task.to/[Toronto Area Security Klatch (TASK)] – TASK provides a forum for experts to encourage discussion and share expertise in understanding the latest trends and security threats facing computer networks, systems and data.
+
+* https://www.linkedin.com/groups/14315127/[Women in Security and Privacy (WISP) Toronto Chapter] - WISP’s mission is to advance women and underrepresented communities to lead the future of privacy and security.
 
 ----
 
