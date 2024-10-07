@@ -2,6 +2,16 @@ CCN CyberPath GTA is a <a href="https://www.canadiancybersecuritynetwork.com" ta
 
 <p>Please note that the list of links and resources provided is not exhaustive. It is meant to guide the users and provide quick access to necessary sources of information.</p> <p>Many thanks to <a href="https://www.linkedin.com/in/stefanlesaru/" target="_blank">Stefan Lesaru</a> and <a href="https://www.linkedin.com/in/shazeen-a/" target="_blank">Shazeen Ahmed</a> as the main drivers of this content.</p>
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <p>Contact us here: <a href="https://canadiancybersecuritynetwork.com/contact-us" target="_blank">https://canadiancybersecuritynetwork.com/contact-us</
+
 
 <h2>Main CyberPath Phases</h2>
 <ul>
